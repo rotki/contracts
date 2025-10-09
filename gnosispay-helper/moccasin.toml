@@ -1,0 +1,21 @@
+[project]
+src = "src"
+out = "out"
+dot_env = ".env"
+
+[networks.pyevm]
+is_zksync = false
+
+[networks.anvil]
+url = "http://127.0.0.1:8545"
+prompt_live = false
+save_to_db = false
+chain_id = 31337
+
+[networks.gnosis]
+url = "https://rpc.gnosischain.com"
+chain_id = 100
+deployer_script = "script/deploy.py"
+
+[networks.contracts]
+pay_helper = {  deployer_script = "script/deploy.py" }
